@@ -1,6 +1,6 @@
 {
   "summary": {
-    "checkedAt": "2026-12-07T01:55:31.838Z",
+    "checkedAt": "2026-12-08T06:48:11.262Z",
     "mode": "all",
     "catalogueReportedTotal": 4838,
     "catalogueRowsReturned": 4838,
@@ -10,7 +10,7 @@
     "duplicateNsuidRows": 431,
     "pricesReturned": 4407,
     "priceCoveragePercent": 100,
-    "activeDiscountsFound": 680,
+    "activeDiscountsFound": 685,
     "missingPriceCount": 0,
     "missingPrices": []
   },
@@ -22531,13 +22531,6 @@
           "currency": "TWD",
           "raw_value": "898"
         },
-        "discount_price": {
-          "amount": "TWD 628",
-          "currency": "TWD",
-          "raw_value": "628",
-          "start_datetime": "2026-11-11T15:00:00Z",
-          "end_datetime": "2026-12-07T14:59:59Z"
-        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -22594,13 +22587,6 @@
           "amount": "TWD 746",
           "currency": "TWD",
           "raw_value": "746"
-        },
-        "discount_price": {
-          "amount": "TWD 522",
-          "currency": "TWD",
-          "raw_value": "522",
-          "start_datetime": "2026-11-11T15:00:00Z",
-          "end_datetime": "2026-12-07T14:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -34493,6 +34479,13 @@
           "currency": "TWD",
           "raw_value": "199"
         },
+        "discount_price": {
+          "amount": "TWD 37",
+          "currency": "TWD",
+          "raw_value": "37",
+          "start_datetime": "2026-12-07T07:00:00Z",
+          "end_datetime": "2027-01-02T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -42256,6 +42249,13 @@
           "currency": "TWD",
           "raw_value": "335"
         },
+        "discount_price": {
+          "amount": "TWD 67",
+          "currency": "TWD",
+          "raw_value": "67",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -45065,13 +45065,6 @@
           "amount": "TWD 239",
           "currency": "TWD",
           "raw_value": "239"
-        },
-        "discount_price": {
-          "amount": "TWD 191",
-          "currency": "TWD",
-          "raw_value": "191",
-          "start_datetime": "2026-11-16T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -49659,6 +49652,13 @@
           "amount": "TWD 698",
           "currency": "TWD",
           "raw_value": "698"
+        },
+        "discount_price": {
+          "amount": "TWD 139",
+          "currency": "TWD",
+          "raw_value": "139",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -77227,13 +77227,6 @@
           "currency": "TWD",
           "raw_value": "250"
         },
-        "discount_price": {
-          "amount": "TWD 93",
-          "currency": "TWD",
-          "raw_value": "93",
-          "start_datetime": "2026-11-23T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
-        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -80384,13 +80377,6 @@
           "amount": "TWD 319",
           "currency": "TWD",
           "raw_value": "319"
-        },
-        "discount_price": {
-          "amount": "TWD 95",
-          "currency": "TWD",
-          "raw_value": "95",
-          "start_datetime": "2026-11-23T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -90388,13 +90374,6 @@
           "amount": "TWD 102",
           "currency": "TWD",
           "raw_value": "102"
-        },
-        "discount_price": {
-          "amount": "TWD 71",
-          "currency": "TWD",
-          "raw_value": "71",
-          "start_datetime": "2026-11-26T15:00:00Z",
-          "end_datetime": "2026-12-07T14:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -113810,13 +113789,6 @@
           "currency": "TWD",
           "raw_value": "319"
         },
-        "discount_price": {
-          "amount": "TWD 95",
-          "currency": "TWD",
-          "raw_value": "95",
-          "start_datetime": "2026-11-23T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
-        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -120063,6 +120035,13 @@
           "amount": "TWD 1,190",
           "currency": "TWD",
           "raw_value": "1190"
+        },
+        "discount_price": {
+          "amount": "TWD 714",
+          "currency": "TWD",
+          "raw_value": "714",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -130523,13 +130502,6 @@
           "amount": "TWD 213",
           "currency": "TWD",
           "raw_value": "213"
-        },
-        "discount_price": {
-          "amount": "TWD 106",
-          "currency": "TWD",
-          "raw_value": "106",
-          "start_datetime": "2026-11-16T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -150290,6 +150262,13 @@
           "currency": "TWD",
           "raw_value": "199"
         },
+        "discount_price": {
+          "amount": "TWD 99",
+          "currency": "TWD",
+          "raw_value": "99",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2026-12-21T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -151059,6 +151038,13 @@
           "amount": "TWD 217",
           "currency": "TWD",
           "raw_value": "217"
+        },
+        "discount_price": {
+          "amount": "TWD 92",
+          "currency": "TWD",
+          "raw_value": "92",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2026-12-21T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -152023,13 +152009,6 @@
           "amount": "TWD 102",
           "currency": "TWD",
           "raw_value": "102"
-        },
-        "discount_price": {
-          "amount": "TWD 71",
-          "currency": "TWD",
-          "raw_value": "71",
-          "start_datetime": "2026-11-26T15:00:00Z",
-          "end_datetime": "2026-12-07T14:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -179721,13 +179700,6 @@
           "currency": "TWD",
           "raw_value": "400"
         },
-        "discount_price": {
-          "amount": "TWD 79",
-          "currency": "TWD",
-          "raw_value": "79",
-          "start_datetime": "2026-11-21T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
-        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -179852,6 +179824,13 @@
           "amount": "TWD 199",
           "currency": "TWD",
           "raw_value": "199"
+        },
+        "discount_price": {
+          "amount": "TWD 37",
+          "currency": "TWD",
+          "raw_value": "37",
+          "start_datetime": "2026-12-07T07:00:00Z",
+          "end_datetime": "2027-01-02T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -195739,13 +195718,6 @@
           "currency": "TWD",
           "raw_value": "299"
         },
-        "discount_price": {
-          "amount": "TWD 89",
-          "currency": "TWD",
-          "raw_value": "89",
-          "start_datetime": "2026-11-23T16:00:00Z",
-          "end_datetime": "2026-12-07T15:59:59Z"
-        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -197417,6 +197389,13 @@
           "currency": "TWD",
           "raw_value": "560"
         },
+        "discount_price": {
+          "amount": "TWD 224",
+          "currency": "TWD",
+          "raw_value": "224",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -197548,6 +197527,13 @@
           "amount": "TWD 560",
           "currency": "TWD",
           "raw_value": "560"
+        },
+        "discount_price": {
+          "amount": "TWD 224",
+          "currency": "TWD",
+          "raw_value": "224",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -202138,6 +202124,13 @@
           "currency": "TWD",
           "raw_value": "860"
         },
+        "discount_price": {
+          "amount": "TWD 292",
+          "currency": "TWD",
+          "raw_value": "292",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -202199,6 +202192,13 @@
           "amount": "TWD 860",
           "currency": "TWD",
           "raw_value": "860"
+        },
+        "discount_price": {
+          "amount": "TWD 129",
+          "currency": "TWD",
+          "raw_value": "129",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -225088,6 +225088,13 @@
           "currency": "TWD",
           "raw_value": "1190"
         },
+        "discount_price": {
+          "amount": "TWD 297",
+          "currency": "TWD",
+          "raw_value": "297",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -225861,6 +225868,13 @@
           "amount": "TWD 1,190",
           "currency": "TWD",
           "raw_value": "1190"
+        },
+        "discount_price": {
+          "amount": "TWD 297",
+          "currency": "TWD",
+          "raw_value": "297",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -242007,6 +242021,13 @@
           "currency": "TWD",
           "raw_value": "598"
         },
+        "discount_price": {
+          "amount": "TWD 179",
+          "currency": "TWD",
+          "raw_value": "179",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
+        },
         "gold_point": {
           "basic_gift_gp": "0",
           "basic_gift_rate": "0",
@@ -242300,6 +242321,13 @@
           "amount": "TWD 748",
           "currency": "TWD",
           "raw_value": "748"
+        },
+        "discount_price": {
+          "amount": "TWD 523",
+          "currency": "TWD",
+          "raw_value": "523",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
@@ -250123,6 +250151,13 @@
           "amount": "TWD 598",
           "currency": "TWD",
           "raw_value": "598"
+        },
+        "discount_price": {
+          "amount": "TWD 179",
+          "currency": "TWD",
+          "raw_value": "179",
+          "start_datetime": "2026-12-07T16:00:00Z",
+          "end_datetime": "2027-01-03T15:59:59Z"
         },
         "gold_point": {
           "basic_gift_gp": "0",
