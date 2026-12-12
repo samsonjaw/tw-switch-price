@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T10:20:21.583Z",
+  "updatedAt": "2026-12-12T10:35:53.604Z",
   "snapshots": {
     "70010000131657": [
       {
@@ -4947,6 +4947,12 @@
         "regularPrice": 880,
         "salePrice": null,
         "effectivePrice": 880
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 880,
+        "salePrice": 352,
+        "effectivePrice": 352
       }
     ],
     "70010000130656": [
@@ -13017,6 +13023,12 @@
         "regularPrice": 110,
         "salePrice": null,
         "effectivePrice": 110
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 110,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000126950": [
@@ -13037,6 +13049,12 @@
         "regularPrice": 110,
         "salePrice": null,
         "effectivePrice": 110
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 110,
+        "salePrice": 55,
+        "effectivePrice": 55
       }
     ],
     "70010000124312": [
@@ -13105,6 +13123,12 @@
         "regularPrice": 110,
         "salePrice": null,
         "effectivePrice": 110
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 110,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000122494": [
@@ -13125,6 +13149,12 @@
         "regularPrice": 110,
         "salePrice": null,
         "effectivePrice": 110
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 110,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000122425": [
@@ -13201,6 +13231,12 @@
         "regularPrice": 110,
         "salePrice": null,
         "effectivePrice": 110
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 110,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000110114": [
@@ -15925,6 +15961,12 @@
         "regularPrice": 315,
         "salePrice": 94,
         "effectivePrice": 94
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 315,
+        "salePrice": null,
+        "effectivePrice": 315
       }
     ],
     "70010000121085": [
@@ -21893,6 +21935,12 @@
         "regularPrice": 555,
         "salePrice": null,
         "effectivePrice": 555
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 555,
+        "salePrice": 333,
+        "effectivePrice": 333
       }
     ],
     "70010000117438": [
@@ -26555,6 +26603,12 @@
         "regularPrice": 299,
         "salePrice": null,
         "effectivePrice": 299
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 299,
+        "salePrice": 59,
+        "effectivePrice": 59
       }
     ],
     "70010000094371": [
@@ -27265,6 +27319,12 @@
         "regularPrice": 299,
         "salePrice": null,
         "effectivePrice": 299
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 299,
+        "salePrice": 59,
+        "effectivePrice": 59
       }
     ],
     "70010000080605": [
@@ -27409,6 +27469,12 @@
         "regularPrice": 299,
         "salePrice": null,
         "effectivePrice": 299
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 299,
+        "salePrice": 59,
+        "effectivePrice": 59
       }
     ],
     "70010000091709": [
@@ -28049,6 +28115,12 @@
         "regularPrice": 319,
         "salePrice": 95,
         "effectivePrice": 95
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 319,
+        "salePrice": null,
+        "effectivePrice": 319
       }
     ],
     "70010000106992": [
@@ -28943,6 +29015,12 @@
         "regularPrice": 299,
         "salePrice": null,
         "effectivePrice": 299
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 299,
+        "salePrice": 59,
+        "effectivePrice": 59
       }
     ],
     "70010000109719": [
@@ -29913,6 +29991,12 @@
         "regularPrice": 555,
         "salePrice": null,
         "effectivePrice": 555
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 555,
+        "salePrice": 333,
+        "effectivePrice": 333
       }
     ],
     "70010000091951": [
@@ -31227,6 +31311,12 @@
         "regularPrice": 500,
         "salePrice": null,
         "effectivePrice": 500
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 500,
+        "salePrice": 350,
+        "effectivePrice": 350
       }
     ],
     "70010000109994": [
@@ -35709,6 +35799,12 @@
         "regularPrice": 555,
         "salePrice": null,
         "effectivePrice": 555
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 555,
+        "salePrice": 333,
+        "effectivePrice": 333
       }
     ],
     "70010000092463": [
@@ -46323,6 +46419,12 @@
         "regularPrice": 149,
         "salePrice": null,
         "effectivePrice": 149
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 149,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000081869": [
@@ -49805,6 +49907,12 @@
         "regularPrice": 175,
         "salePrice": null,
         "effectivePrice": 175
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 175,
+        "salePrice": 79,
+        "effectivePrice": 79
       }
     ],
     "70010000061365": [
@@ -51349,6 +51457,12 @@
         "regularPrice": 149,
         "salePrice": null,
         "effectivePrice": 149
+      },
+      {
+        "at": "2026-12-12T10:35:53.604Z",
+        "regularPrice": 149,
+        "salePrice": 30,
+        "effectivePrice": 30
       }
     ],
     "70010000038649": [
